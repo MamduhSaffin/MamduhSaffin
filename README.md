@@ -2,83 +2,54 @@
 
 # Muhammad Mamduh Saffin
 
-**Founder · TGPU Digital Ecosystem & TGPU Gulf Advisory**
+**Founder, TGPU Legacy · Product Builder · Malaysia–GCC Business Development**
 
-*Digital learning · Practical technology · Malaysia ↔ GCC connections*
+Building practical digital products, responsible AI solutions and cross-border business infrastructure.
 
-[**Explore my founder portfolio**](https://founder.tgpu.my/) · [**TGPU Digital**](https://tgpu.my/) · [**TGPU Gulf Advisory**](https://tgpugulf.com/)
+[Corporate HQ](https://tgpu.my/) · [Technology portfolio](https://tgpu.tech/) · [Gulf Advisory](https://tgpugulf.com/) · [Founder portfolio](https://founder.tgpu.my/)
 
 </div>
 
----
+## About
 
-### Hello, I'm Mamduh
+I lead TGPU Legacy, a Malaysia-founded initiative bringing together digital products, engineering and GCC market-entry coordination. My focus is turning practical problems into accessible, testable solutions, with particular attention to multilingual experiences and responsible deployment.
 
-I build and coordinate practical digital initiatives that bring together **education, multilingual communication, technology and cross-border collaboration**.
+## TGPU ecosystem
 
-My work is organised around two distinct initiatives:
+| Family | Focus |
+| --- | --- |
+| [TGPU Legacy](https://tgpu.my/) | Corporate HQ and group governance |
+| [TGPU Digital Ecosystem](https://github.com/tgpu-digital-ecosystem) | Education, community, travel and everyday digital products |
+| [TGPU Innovator Labs](https://github.com/tgpu-innovation-labs) | Product engineering, AI, SaaS and shared infrastructure |
+| [TGPU Gulf Advisory](https://tgpugulf.com/) | Malaysia–GCC commercial coordination and market-entry advisory |
 
-| TGPU Digital Ecosystem | TGPU Gulf Advisory |
-| :--- | :--- |
-| **[tgpu.my](https://tgpu.my/)** | **[tgpugulf.com](https://tgpugulf.com/)** |
-| Educational technology, accessible learning experiences, useful digital tools and community platforms. | Malaysia–Saudi Arabia/GCC market-entry advisory, commercial introductions and business coordination. |
-| [Explore the digital applications](https://tgpu.my/) | [Read the Gulf company profile](https://tgpugulf.com/company-profile/) |
+## Selected projects
 
-**[Visit my interactive founder portfolio →](https://founder.tgpu.my/)**
+| Project | Focus |
+| --- | --- |
+| [EcoMatch Health AI](https://github.com/MamduhSaffin/ecomatch-health-ai) | Hackathon prototype for healthcare resource forecasting and waste reduction; synthetic data |
+| [TEMAN Haramain](https://teman.tgpu.tech/) | Digital companion for Hajj and Umrah |
+| [NIAGA](https://niaga.tgpu.tech/) | Digital tools for business operations |
+| [OPTIC](https://optic.tgpu.tech/) | Branded digital presence for businesses |
+| [TGPU IQRA](https://iqra.tgpu.my/) | Foundational Arabic literacy |
+| [GCC Market Entry](https://gccmarketentry.me/) | Public resources for GCC market-entry readiness |
 
-### Digital applications & learning
+Projects are at different development and release stages; links do not imply commercial readiness.
 
-| Project | Purpose |
-| :--- | :--- |
-| [TGPU IQRA](https://iqra.tgpu.my/) | Disciplined introductory Arabic literacy and sequential learning |
-| [TEMAN Haramain](https://teman.tgpu.my/) | Accessible Hajj and Umrah orientation, with senior-friendly considerations |
-| [TGPU ILMU](https://ilmu.tgpu.my/) | Source-led Islamic reference discovery and reading |
-| [TGPU Academy](https://academy.tgpu.my/) | Community learning and classroom support |
-| [TGPU Learning Hub](https://learning.tgpu.my/) | Open educational resource discovery |
-| [SATU](https://satu.tgpu.my/) | Everyday productivity tools for small businesses |
-| [Khalifah Kecil](https://khalifah.tgpu.my/) | Family and children's educational experiences |
-| [TGPU Watch](https://watch.tgpu.my/) | Educational media discovery |
-| [TGPU Wellness](https://wellness.tgpu.my/) | General wellbeing information |
+## Engineering approach
 
-These are distinct applications at different release stages. A link does not imply every feature is publicly available or complete.
+- Mobile-first, accessible and multilingual product experiences.
+- Responsible AI, evidence-based testing and transparent limitations.
+- Secure authentication, privacy-aware architecture and documented releases.
 
-### Malaysia ↔ GCC
+**Technology:** TypeScript · JavaScript · React · PWAs · Cloudflare Workers · Supabase · PostgreSQL · GitHub Actions
 
-Through **[TGPU Gulf Advisory](https://tgpugulf.com/)**, I work on practical business connections, market-entry coordination and digital infrastructure for Malaysia and GCC opportunities.
+## Collaboration
 
-- [TGPU Gulf Advisory — company profile](https://tgpugulf.com/company-profile/)
-- [GCC Connect](https://connect.tgpugulf.com/) — business coordination platform
-- [GCC Match](https://match.tgpugulf.com/) — business matching platform
-- [GCC Market Entry](https://gccmarketentry.me/) — informational market-entry resources
+Open to practical product pilots, engineering collaboration and Malaysia–GCC business partnerships.
 
-Commercial projects and restricted features are governed separately from the public-benefit educational ecosystem.
-
-### My working approach
-
-- **Build for real people:** accessible, mobile-friendly and multilingual where useful.
-- **Ship responsibly:** verify actual functionality, privacy, content quality and deployment.
-- **Use AI carefully:** assist research and development without inventing capabilities or replacing qualified expertise.
-- **Preserve continuity:** maintain existing working systems and document meaningful decisions.
-
-I work with **HTML, CSS, JavaScript, TypeScript, React, PWAs, Supabase, GitHub Actions, Cloudflare and Azure**, while continuing to develop my technical skills.
-
-### Selected repositories
-
-| Repository | Area |
-| :--- | :--- |
-| [TEMAN Haramain](https://github.com/MamduhSaffin/TEMAN-Haramain-by-TGPU) | Pilgrim-oriented digital experiences |
-| [SATU](https://github.com/MamduhSaffin/SATU) | Micro-business productivity |
-| [Khalifah Kecil](https://github.com/MamduhSaffin/khalifah-kecil) | Educational technology |
-| [GCC Market Entry](https://github.com/MamduhSaffin/sell-to-the-middle-east) | Malaysia–GCC information resources |
-
-Some repositories are private or maintained under the [TGPU Digital Ecosystem organisation](https://github.com/tgpu-digital-ecosystem).
-
-### Connect
-
-[**Founder portfolio**](https://founder.tgpu.my/) · [**LinkedIn**](https://www.linkedin.com/in/muhammad-mamduh) · [**TGPU Digital**](https://tgpu.my/) · [**TGPU Gulf**](https://tgpugulf.com/)
-
-For Gulf commercial enquiries: **[mamduh@tgpugulf.com](mailto:mamduh@tgpugulf.com)**
+[LinkedIn](https://www.linkedin.com/in/muhammad-mamduh) · [Email](mailto:mamduh@tgpu.my) · [Gulf commercial enquiries](mailto:mamduh@tgpugulf.com)
 
 ---
 
-<div align="center"><sub>Purposeful technology. Accessible knowledge. Practical connections.</sub></div>
+<div align="center">Purposeful technology. Accessible knowledge. Practical connections.</div>
